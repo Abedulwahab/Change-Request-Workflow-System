@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | Change Request System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="loadDashboard()">
+
+  <nav class="navbar">
+    <h2>Change Request System</h2>
+    <div>
+      <a href="index.html">Dashboard</a>
+      <a href="add-request.html">Add Request</a>
+      <a href="requests.html">Requests</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Change Request Workflow System</h1>
+    <p>Manage, track, and control software change requests step by step.</p>
+    <a href="add-request.html" class="main-btn">Create New Request</a>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Total Requests</h3>
+      <p id="totalRequests">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Open Requests</h3>
+      <p id="openRequests">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Closed Requests</h3>
+      <p id="closedRequests">0</p>
+    </div>
+
+    <div class="card">
+      <h3>High Priority</h3>
+      <p id="highRequests">0</p>
+    </div>
+  </section>
+
+  <section class="workflow-box">
+    <h2>Workflow Stages</h2>
+    <div class="workflow">
+      <span>Open</span>
+      <span>Analyzed</span>
+      <span>Approved</span>
+      <span>Implemented</span>
+      <span>Verified</span>
+      <span>Closed</span>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

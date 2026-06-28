@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Request</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <h2>Change Request System</h2>
+    <div>
+      <a href="index.html">Dashboard</a>
+      <a href="add-request.html">Add Request</a>
+      <a href="requests.html">Requests</a>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <h1>Add Change Request</h1>
+    <p>Create a new software change request.</p>
+  </section>
+
+  <section class="form-container">
+    <div class="form-card">
+      <label>Description</label>
+      <input type="text" id="description" placeholder="Example: Fix login error" />
+
+      <label>Type</label>
+      <select id="type">
+        <option value="Bug">Bug</option>
+        <option value="Feature">Feature</option>
+        <option value="Improvement">Improvement</option>
+      </select>
+
+      <label>Priority</label>
+      <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+
+      <label>Affected Component</label>
+      <input type="text" id="component" placeholder="Example: Login Module" />
+
+      <label>Submitted By</label>
+      <input type="text" id="submittedBy" placeholder="Example: Aseel" />
+
+      <button class="main-btn full" onclick="addRequest()">Add Request</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
